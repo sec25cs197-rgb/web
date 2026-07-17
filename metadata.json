@@ -1,0 +1,8 @@
+{
+  "name": "CheckMate",
+  "description": "A modern, professional, and fully responsive checklist web application that helps users overcome forgetfulness by organizing recurring tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
